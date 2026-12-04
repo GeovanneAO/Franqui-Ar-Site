@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com a Franqui-Ar Energia Solar.">
+  <title>Contato | Franqui-Ar Energia Solar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html"><span class="logo-nome">FRANQUI-AR</span><span class="logo-subtitulo">ENERGIA SOLAR</span></a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu" aria-label="Navegação principal"><a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a class="menu-contato ativo" href="contato.html">Fale conosco</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-banner">
+      <div class="container"><span class="etiqueta etiqueta-verde">FALE CONOSCO</span><h1>Vamos conversar?</h1><p>Preencha os campos abaixo para registrar sua mensagem.</p></div>
+    </section>
+    <section class="secao">
+      <div class="container contato-grade">
+        <div class="contato-info">
+          <span class="etiqueta etiqueta-verde">ENTRE EM CONTATO</span>
+          <h2>Conte um pouco sobre o que você precisa.</h2>
+          <p>Envie suas dúvidas ou solicite informações sobre energia solar. Os campos com asterisco são obrigatórios.</p>
+          <div class="contato-nota"><span>☀</span><p>Nossa equipe está pronta para ajudar. Enviando seu formulário, a gente olha todas as mensagens recebidas.</p></div>
+        </div>
+        <form class="formulario" id="form-real" action="salvar_contato.jsp" method="post">
+          <div class="campo"><label for="nome">Nome completo *</label><input type="text" id="nome" name="nome" placeholder="Digite seu nome" required></div>
+          <div class="campo-duplo">
+            <div class="campo"><label for="email">E-mail *</label><input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required></div>
+            <div class="campo"><label for="telefone">Telefone</label><input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000"></div>
+          </div>
+          <div class="campo"><label for="tipo">Tipo de projeto</label><select id="tipo" name="tipo"><option value="">Selecione uma opção</option><option>Residencial</option><option>Empresarial</option><option>Outro / Ainda não sei</option></select></div>
+          <div class="campo"><label for="mensagem">Mensagem *</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea></div>
+          <p class="form-aviso">* Campos obrigatórios</p>
+          <button class="botao botao-verde botao-enviar" type="submit">Enviar mensagem</button>
+          <p class="mensagem-formulario" id="mensagem-formulario" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape"><div class="container rodape-conteudo"><a class="logo logo-rodape" href="index.html"><span class="logo-nome">FRANQUI-AR</span><span class="logo-subtitulo">ENERGIA SOLAR</span></a><p>Energia solar: conheça as possibilidades para seu projeto.</p><div class="rodape-links"><a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a href="contato.html">Contato</a></div></div><div class="container rodape-final">© <span class="ano-atual"></span> Franqui-Ar Energia Solar</div></footer>
+</body>
+</html>
